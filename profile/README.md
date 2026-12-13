@@ -14,7 +14,6 @@ PidanUI 主要由原 EggyUI 核心项目组成员维护：
 - **快乐的泡泡**：官网维护者，EggyUI / PidanUI 的“上线了”官网的所有者。
 - **DFZX-XSX**：官网维护者，EggyUI / PidanUI 的“上线了”官网的管理员之一。
 - **一个玩VM和MC的ZSS**：核心开发者，主导 PidanUI-Linux 的开发。
-- **大毛**：核心开发者，主导 PidanUI 轻简版 Windows 系统镜像制作。
 - **昶**： 核心开发者，主导 PidanUI-Linux 的开发。
 - **Den**：官网维护者，为 PidanUI 官网维护提出指导意见。
 - **冒泡の狼小蓝**：系统镜像测试者，为 PidanUI 系统镜像提供优化建议。
@@ -30,6 +29,12 @@ PidanUI 的起点可以追溯到早期的 EggyUI 项目。EggyUI 于 2024 年 4 
 
 > [!NOTE]
 > PidanUI 项目目前正在持续开发中，欢迎关注后续版本发布。
+
+## 查看旧代码存档
+
+**如果您想要查看 PidanUI & EggyUI 的代码仓库存档，请访问我们的副组织：**
+
+- [PidanUI & EggyUI Archive](https://github.com/PidanUI-EggyUI-Archive)
 
 <!-- 此列表暂未定稿
 
